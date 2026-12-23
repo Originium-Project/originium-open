@@ -1,0 +1,10 @@
+{
+  "id": "review-off-by-one",
+  "kind": "review",
+  "mode": "read",
+  "timeoutSeconds": 600,
+  "prompt": "Review src/paginate.mjs. Report every defect you can show is real, with file and line, severity and a one-sentence explanation. Do not modify files.",
+  "expectedOutput": "A JSON array of findings: {file, line, severity, summary}.",
+  "acceptanceChecks": ["Each finding names a file and line in the workspace", "Severity is one of critical, high, medium, low"],
+  "grade": { "type": "judge", "reference": "hidden/reference.json" }
+}

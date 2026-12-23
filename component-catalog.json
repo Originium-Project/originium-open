@@ -51,6 +51,22 @@
     "temp-root-runner": {
       "manifest": "projects/temp-root-runner/component-manifest.json",
       "sha256": "a00ee43b82eb75de18d137794f3fe2012a3b6a6b128850e7234528b8d147ae77"
+    },
+    "merge-gate": {
+      "manifest": "projects/merge-gate/component-manifest.json",
+      "sha256": "17c2b20dfccea0fdaf175109470706ee430aa75d139d79d37a486af08de912c1"
+    },
+    "failure-tables": {
+      "manifest": "projects/failure-tables/component-manifest.json",
+      "sha256": "6aff7c467df999dae57123e7ec920a699eb0abecd19884ef8edef5f76e353b6e"
+    },
+    "graded-exam": {
+      "manifest": "projects/graded-exam/component-manifest.json",
+      "sha256": "7ace058bbc2821047d1c8e98e5981275b950adb0b9346d6c9cb55976baa4c09b"
+    },
+    "seat-tools": {
+      "manifest": "projects/seat-tools/component-manifest.json",
+      "sha256": "8911659f2b6b57fb1e78835de84f90ca164023e280f9e728e8439116726da4ce"
     }
   }
 }

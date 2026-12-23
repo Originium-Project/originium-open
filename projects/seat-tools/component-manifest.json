@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "component": "seat-tools",
+  "status": "LOCAL_ADDITION_PENDING_PARENT_REVIEW",
+  "scope": "Four Bash scripts for coding-agent sessions that share tmux and one machine (inbox wait, guarded typing into a pane, timed retries, slots for heavy commands) with offline unittest files. They call installed Bash, tmux, flock and systemd-run; none is shipped. No dependencies, fonts or images are bundled. Earlier component approvals do not apply.",
+  "license": "MIT",
+  "copyright_owner": "Originium Project contributors",
+  "source": {
+    "name": "seat-tools (extracted from a private repository; the public files were stripped of project-specific names and carry no history)",
+    "revision": null,
+    "imported_files": {}
+  },
+  "not_imported": [
+    "Git history",
+    "private drafting notes",
+    "project-specific names, paths and issue numbers"
+  ],
+  "derivations": {
+    "inbox-wait.sh, nudge.sh, timed-nudge.sh, swarm-run.sh": "Private tools with fixed paths replaced by settings, the remote-host branch of nudge.sh removed and private comments removed.",
+    "test_nudge.py": "Private regression tests with invented pane footers, model names and quota figures.",
+    "test_tools.py": "Newly written for this component."
+  },
+  "public_paths": [
+    "LICENSE",
+    "README.md",
+    "component-manifest.json",
+    "inbox-wait.sh",
+    "nudge.sh",
+    "swarm-run.sh",
+    "test_nudge.py",
+    "test_tools.py",
+    "timed-nudge.sh"
+  ],
+  "retained_files": {
+    "LICENSE": {
+      "sha256": "401c961f4a4faa51447f4e32a92941b2de4004fbbc959f458e6c1036faa82432",
+      "bytes": 1087
+    },
+    "README.md": {
+      "sha256": "2486f1d73680d4c6c58bdb8389cb1a55f9476c74f07100c3143f6171b92cf9ef",
+      "bytes": 2198
+    },
+    "inbox-wait.sh": {
+      "sha256": "403401b80545ced2674ba5b1d065bdcc087e113838fd6e355d4a083dd075df7d",
+      "bytes": 995
+    },
+    "nudge.sh": {
+      "sha256": "2b8eec18de3033d93888020124e4873957142b96139736d7acc7d19aef8e6a70",
+      "bytes": 13965
+    },
+    "swarm-run.sh": {
+      "sha256": "0f1bf31948a2840de8ab6837ca43d6c4fda2a306a4c5acb6eef1d51acc1a258d",
+      "bytes": 1614
+    },
+    "test_nudge.py": {
+      "sha256": "244fe54e7c260234310757a4d32e2d5bca4466fed8f94d7fd425999e070e9e35",
+      "bytes": 12856
+    },
+    "test_tools.py": {
+      "sha256": "84b80cff76f79689648b900d153c2fe6a194e6c3af2bd7be2c725452eeea3c9a",
+      "bytes": 3774
+    },
+    "timed-nudge.sh": {
+      "sha256": "a2ba5b58681d56668ea231628d2b5e73115a24e28fceb833c94ca9db42f1728d",
+      "bytes": 3414
+    }
+  }
+}

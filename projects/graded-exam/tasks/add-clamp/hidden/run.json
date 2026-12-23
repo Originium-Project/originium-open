@@ -1,0 +1,1 @@
+["node", "--test", "--test-isolation=none", "--test-reporter=tap", "tests/num.test.mjs"]

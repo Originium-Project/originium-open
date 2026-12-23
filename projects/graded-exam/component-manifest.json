@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "component": "graded-exam",
+  "status": "LOCAL_ADDITION_PENDING_PARENT_REVIEW",
+  "scope": "The grading half of a coding-model exam: task format, sandboxed hidden tests and a 0 to 1 score for code tasks (Node.js built-ins only; needs Bubblewrap, Git and, for Python tasks, Python 3), two synthetic tasks and offline tests. No model runner, results, review scorer or private tasks. No dependencies, fonts or images are bundled. Earlier component approvals do not apply.",
+  "license": "MIT",
+  "copyright_owner": "Originium Project contributors",
+  "source": {
+    "name": "graded-exam (extracted from a private repository; the public files were stripped of project-specific names and carry no history)",
+    "revision": null,
+    "imported_files": {}
+  },
+  "not_imported": [
+    "Git history",
+    "private drafting notes",
+    "project-specific names, paths and issue numbers"
+  ],
+  "derivations": {
+    "lib/sandbox.mjs": "From the private runner's grader: pinned wrapper hashes replaced by a task contract; host layout links and externalized Node packages added so it runs on Arch and Debian.",
+    "lib/score.mjs": "From the script that scored code runs: task folder parameterized and candidate code moved inside the sandbox.",
+    "lib/io.mjs, lib/workspace.mjs, lib/tasks.mjs": "Trimmed from the private runner; model, plan and provider handling removed.",
+    "grade.mjs, tasks/, tests/": "Newly written for this component."
+  },
+  "public_paths": [
+    "LICENSE",
+    "README.md",
+    "component-manifest.json",
+    "grade.mjs",
+    "lib/io.mjs",
+    "lib/sandbox.mjs",
+    "lib/score.mjs",
+    "lib/tasks.mjs",
+    "lib/workspace.mjs",
+    "tasks/add-clamp/hidden/overlay/tests/num.test.mjs",
+    "tasks/add-clamp/hidden/reference.patch",
+    "tasks/add-clamp/hidden/run.json",
+    "tasks/add-clamp/task.json",
+    "tasks/add-clamp/workspace.tar",
+    "tasks/review-off-by-one/hidden/reference.json",
+    "tasks/review-off-by-one/task.json",
+    "tasks/review-off-by-one/workspace.tar",
+    "tests/fixtures/add-clamp-half.patch",
+    "tests/grade.test.mjs"
+  ],
+  "retained_files": {
+    "LICENSE": {
+      "sha256": "401c961f4a4faa51447f4e32a92941b2de4004fbbc959f458e6c1036faa82432",
+      "bytes": 1087
+    },
+    "README.md": {
+      "sha256": "e813051cb6ad97a6dcc0450dda2f82ab32264a7eda89d13e316a540fec5f326a",
+      "bytes": 2816
+    },
+    "grade.mjs": {
+      "sha256": "8f0cb6d52dde503921d9fa5b2d8467b017d5f360b15a950a0341450b424e61c1",
+      "bytes": 798
+    },
+    "lib/io.mjs": {
+      "sha256": "12a87078057d23878b4d36c6e3625796bc1b6655c9f18895a2ebaf7bead48a97",
+      "bytes": 3585
+    },
+    "lib/sandbox.mjs": {
+      "sha256": "9f17b87b6a3dea467903190beab471e9185d99ee14a9c5475932856510d852f1",
+      "bytes": 6208
+    },
+    "lib/score.mjs": {
+      "sha256": "9b93167e68be345387950d48a5c48a52a680c9ccea61cfb5dc7411d7e838a80b",
+      "bytes": 5063
+    },
+    "lib/tasks.mjs": {
+      "sha256": "eeefa72274fece31f741a0460d6122920194e4d20629c542722a776d9ecb55b9",
+      "bytes": 1939
+    },
+    "lib/workspace.mjs": {
+      "sha256": "0e753aa0c0c3f1532f46a271487900f586c9de67c319c06e588d2d05997866d0",
+      "bytes": 3222
+    },
+    "tasks/add-clamp/hidden/overlay/tests/num.test.mjs": {
+      "sha256": "3f04e1669c37b4d52aa5bbe6e8148936d2fb9a1ebc24a9208cc72d91a519e827",
+      "bytes": 592
+    },
+    "tasks/add-clamp/hidden/reference.patch": {
+      "sha256": "211f2c979783bd150f2c01fa2ba5b733155bd3c3b9f1b6b24aaf0bb723cb46af",
+      "bytes": 427
+    },
+    "tasks/add-clamp/hidden/run.json": {
+      "sha256": "ad7e9166a97bde590aee14e89fe98deb3cdcb0e13d65481a9b11de5332414c4f",
+      "bytes": 89
+    },
+    "tasks/add-clamp/task.json": {
+      "sha256": "626bd3cff323216813365a4f7072c8db0ce58e2c8885637b82aea5e52181807a",
+      "bytes": 685
+    },
+    "tasks/add-clamp/workspace.tar": {
+      "sha256": "d400cd5ccdbf98b5c84a6525aede5bfc18767819f400fc6ff362554afdf79b92",
+      "bytes": 10240
+    },
+    "tasks/review-off-by-one/hidden/reference.json": {
+      "sha256": "e1f31a9646439d3ee836487cd1a05b47a074de41ae420a6b65c48001629c2216",
+      "bytes": 431
+    },
+    "tasks/review-off-by-one/task.json": {
+      "sha256": "915433571f6f79449adfc0f6afd4076319a53f6949b768bfb15faf5cc833c936",
+      "bytes": 540
+    },
+    "tasks/review-off-by-one/workspace.tar": {
+      "sha256": "c79c9757e7c241894a37f56302f64c437d1a61bef7795ef410d54bf051dbb222",
+      "bytes": 10240
+    },
+    "tests/fixtures/add-clamp-half.patch": {
+      "sha256": "cdef510484291821ab6752f752dbc9d96727b7d602a162074d2ade2de1e9a341",
+      "bytes": 345
+    },
+    "tests/grade.test.mjs": {
+      "sha256": "5dd3bb54f703be28d0df676dd85c7d8d7b762f3f4b1ee5d9b50ad963051c1b2b",
+      "bytes": 10335
+    }
+  }
+}

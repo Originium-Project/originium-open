@@ -1,0 +1,6 @@
+{
+  "findings": [
+    { "file": "src/paginate.mjs", "line": 3, "severity": "high", "summary": "Pages are documented as 1-based but start is page * size, so page 1 skips the first page of items; it should be (page - 1) * size." },
+    { "file": "src/paginate.mjs", "line": 9, "severity": "medium", "summary": "pageCount rounds down with Math.floor, so a partial last page is not counted; it should round up with Math.ceil." }
+  ]
+}

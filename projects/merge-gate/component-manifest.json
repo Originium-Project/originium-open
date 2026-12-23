@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "component": "merge-gate",
+  "status": "LOCAL_ADDITION_PENDING_PARENT_REVIEW",
+  "scope": "One read-only Python script (standard library only) that checks whether an agent may merge its own pull request, with offline unittest files and a README. It calls the installed gh CLI and Git; checks that read router event logs or a run-checks tool expect parts that are not included. No dependencies, fonts or images are bundled. Earlier component approvals do not apply.",
+  "license": "MIT",
+  "copyright_owner": "Originium Project contributors",
+  "source": {
+    "name": "merge-gate (extracted from a private repository; the public files were stripped of project-specific names and carry no history)",
+    "revision": null,
+    "imported_files": {}
+  },
+  "not_imported": [
+    "Git history",
+    "private drafting notes",
+    "project-specific names, paths and issue numbers"
+  ],
+  "derivations": {
+    "merge-check.py": "Copy of a private team's gate: repository names, paths, environment variables, ticket prefix, provider and backend names and stateful-path patterns replaced by generic ones; comments about private decisions removed.",
+    "test_merge_check_*.py": "Same replacements; one file ported from pytest to unittest; a test of an unpublished script removed."
+  },
+  "public_paths": [
+    "LICENSE",
+    "README.md",
+    "component-manifest.json",
+    "merge-check.py",
+    "test_merge_check_authorship.py",
+    "test_merge_check_body_lines.py",
+    "test_merge_check_desktop_red.py",
+    "test_merge_check_hook_staleness.py",
+    "test_merge_check_large_pr.py",
+    "test_merge_check_owner_word.py",
+    "test_merge_check_track2_base.py"
+  ],
+  "retained_files": {
+    "LICENSE": {
+      "sha256": "401c961f4a4faa51447f4e32a92941b2de4004fbbc959f458e6c1036faa82432",
+      "bytes": 1087
+    },
+    "README.md": {
+      "sha256": "0fab1b5d7dbffdf6838eab96762fd925a23c80162845bebe7cf57569890466ea",
+      "bytes": 4426
+    },
+    "merge-check.py": {
+      "sha256": "2cc943a872b1e70925abec8ffcf6c505d03a609b0380d62e98043415a5de3579",
+      "bytes": 134889
+    },
+    "test_merge_check_authorship.py": {
+      "sha256": "0183847dfb852760670d3c5e452a9bf5d73f1bf5bc0ee34f139616c862da7e01",
+      "bytes": 22867
+    },
+    "test_merge_check_body_lines.py": {
+      "sha256": "cdc34ebd9c640a898c4934e17ba66e0e51ed049c159ead88275ef4bc382215a6",
+      "bytes": 7559
+    },
+    "test_merge_check_desktop_red.py": {
+      "sha256": "a9788395ffe8a343515878803b763574d22e1dc4cb09f6b8b0f83b9bfc861423",
+      "bytes": 24749
+    },
+    "test_merge_check_hook_staleness.py": {
+      "sha256": "b023527cef0ecc6cdf6d4daf0815452eb2493e45eefb49b87ef82dc9d906400c",
+      "bytes": 11219
+    },
+    "test_merge_check_large_pr.py": {
+      "sha256": "5e9871ebe05131e63f8c31c08480e89c9e48c4386bfc187bce253cffb3e2c84e",
+      "bytes": 6606
+    },
+    "test_merge_check_owner_word.py": {
+      "sha256": "87ff6207829e2810706e8a41aa3c5cef4985d87efd57210e251478a52267a478",
+      "bytes": 3082
+    },
+    "test_merge_check_track2_base.py": {
+      "sha256": "49a522166a6cd784845463f310c6158cddc5f347b042b8777d9749047b498e2c",
+      "bytes": 28375
+    }
+  }
+}

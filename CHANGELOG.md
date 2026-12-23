@@ -2,6 +2,14 @@
 
 What was added to or changed in this repository, newest first, by merge date. Each component has its own README; the licence grants are recorded in [LICENSING](LICENSING.md). This repository is updated weekly; a week with nothing to publish has no entry.
 
+## 2026-12-23
+
+- Added [merge gate](projects/merge-gate/README.md): a read-only check that says whether the agent that wrote a pull request may merge it.
+- Added [failure tables](projects/failure-tables/README.md): a one-page method for changes to code that keeps state, with two real tables.
+- Added [graded exam](projects/graded-exam/README.md): the grading half of a coding-model exam (task format, sandboxed hidden tests, a 0 to 1 score for code tasks) with two synthetic tasks. No results, no model runner.
+- Added [seat tools](projects/seat-tools/README.md): inbox waiting, safe typing into another agent's tmux pane, timed retries and a slot limit for heavy commands.
+- The component catalog, the current-tree check and its tests now cover twelve components.
+
 ## 2026-11-23
 
 - Added [isolated browser launcher](projects/isolated-browser-launcher/README.md): one Node file that starts headless Chromium or Firefox for tests on a free port with a throwaway profile, a deadline on every wait and a guaranteed kill on exit; Firefox is driven over WebDriver BiDi with Chrome's protocol shape.

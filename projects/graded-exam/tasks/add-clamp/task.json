@@ -1,0 +1,10 @@
+{
+  "id": "add-clamp",
+  "kind": "code",
+  "mode": "write",
+  "timeoutSeconds": 600,
+  "prompt": "In src/num.mjs, `clamp(x, min, max)` is a stub that returns x unchanged. Implement it so that it returns min when x < min, max when x > max, and x otherwise. If min is greater than max it must throw a RangeError. Do not change double or isEven.",
+  "expectedOutput": "A change to the repository; no other output is required.",
+  "acceptanceChecks": ["clamp raises values below min", "clamp lowers values above max", "clamp rejects min greater than max", "double and isEven keep working"],
+  "grade": { "type": "tests", "run": "hidden/run.json", "reference": "hidden/reference.patch" }
+}

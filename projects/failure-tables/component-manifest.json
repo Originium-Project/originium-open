@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "component": "failure-tables",
+  "status": "LOCAL_ADDITION_PENDING_PARENT_REVIEW",
+  "scope": "A one-page method for failure tables and two real tables from changes to a private job broker. Markdown only; no code, dependencies, fonts or images. Earlier component approvals do not apply.",
+  "license": "MIT",
+  "copyright_owner": "Originium Project contributors",
+  "source": {
+    "name": "failure-tables (extracted from a private repository; the public files were stripped of project-specific names and carry no history)",
+    "revision": null,
+    "imported_files": {}
+  },
+  "not_imported": [
+    "Git history",
+    "private drafting notes",
+    "project-specific names, paths and issue numbers"
+  ],
+  "derivations": {
+    "README.md": "Written for this component.",
+    "examples/evidence-after-a-kill.md": "Private table with session and person names, job and commit ids, dates and source line numbers removed; source file and function names of the private broker are kept.",
+    "examples/ledger-choice-at-start.md": "Private table with session and person names, job ids and plan references removed; file, test and setting names are kept."
+  },
+  "public_paths": [
+    "LICENSE",
+    "README.md",
+    "component-manifest.json",
+    "examples/evidence-after-a-kill.md",
+    "examples/ledger-choice-at-start.md"
+  ],
+  "retained_files": {
+    "LICENSE": {
+      "sha256": "401c961f4a4faa51447f4e32a92941b2de4004fbbc959f458e6c1036faa82432",
+      "bytes": 1087
+    },
+    "README.md": {
+      "sha256": "0feaaad507b752ff00b62f78ceae82918134269656d03bfadf90e4f561b96f95",
+      "bytes": 2487
+    },
+    "examples/evidence-after-a-kill.md": {
+      "sha256": "767ef03455fcb605883b8b49c4b302e45b67c4b1635d77b6030596a64b35ace2",
+      "bytes": 11643
+    },
+    "examples/ledger-choice-at-start.md": {
+      "sha256": "a883bba50dd464daa055a34a437a9aebfc706846074fa01a3157b286aca3d98f",
+      "bytes": 4229
+    }
+  }
+}

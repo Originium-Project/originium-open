@@ -1,0 +1,15 @@
+diff --git a/src/num.mjs b/src/num.mjs
+index aaf6a97..02f8e84 100644
+--- a/src/num.mjs
++++ b/src/num.mjs
+@@ -6,7 +6,8 @@ export function isEven(x) {
+   return x % 2 === 0;
+ }
+ 
+-// TODO: restrict x to the range [min, max].
++// Restrict x to the range [min, max].
+ export function clamp(x, min, max) {
+-  return x;
++  if (min > max) throw new RangeError('min must not exceed max');
++  return Math.min(Math.max(x, min), max);
+ }
